@@ -16,5 +16,5 @@ alias bx = bunx --bun
 alias b = bun
 alias wr = wrangler
 
-alias ytm = yt-dlp -f "bestaudio" -x --audio-format mp3 --audio-quality 0 -o "/home/ruhan/main/Video/Youtube/audio/%(title).200s.%(ext)s"
-alias ytv = yt-dlp -f "bv*+ba/best" --merge-output-format mp4 -o "/home/ruhan/main/Video/Youtube/video/%(title).200s.%(ext)s"
+alias ytm = yt-dlp -f "bestaudio" -x --audio-format mp3 --audio-quality 0 -o ($nu.home-dir | path join 'main' 'Video' 'Youtube' 'audio' '%(title).200s.%(ext)s')
+alias ytv = yt-dlp -f "bv*+ba/best" --merge-output-format mp4 -o ($nu.home-dir | path join 'main' 'Video' 'Youtube' 'video' '%(title).200s.%(ext)s')

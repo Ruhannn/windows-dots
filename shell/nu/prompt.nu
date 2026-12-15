@@ -41,8 +41,9 @@ def prompt-full [] {
         $env.PWD
     }
 
+    let user = ($env.USERNAME? | default $env.USER? | default "")
     let line1 = [
-        (paint $c.c2 "ruhan ")
+        (if ($user | is-not-empty) { paint $c.c2 $"($user) " })
         (paint $c.c3 $pwd)
         (paint $c.c4 (prompt-git))
         (paint $c.c1 (prompt-duration))
